@@ -9,7 +9,7 @@ Le Coran selon la lecture de Warsh ʿan Nâfiʿ, page par page, à partir d'un m
 ## Dans l'application
 
 1. Ouvrir **Coran**, puis **Mushaf Warsh**.
-2. Toucher **Télécharger**.
+2. Toucher la couverture du juz à lire, ou **Tout télécharger**.
 
 ## Contenu
 
@@ -17,7 +17,7 @@ Le Coran selon la lecture de Warsh ʿan Nâfiʿ, page par page, à partir d'un m
 |---|---|
 | `livrets/` | Un ZIP par juz, soit 1 290 pages et 6 236 versets en tout : les pages, leur couverture et la place de chaque verset. Le dernier contient aussi l'invocation de clôture, la notice de l'éditeur et l'index des sourates. |
 | `catalogue.json` | La liste des livrets, leur poids et leur empreinte SHA-256. L'application refuse un fichier qui ne correspond pas. |
-| `couvertures/` | Les couvertures des livrets. |
+| `couvertures/` | Les couvertures des livrets, et les trente en petit dans un seul fichier pour l'étagère de l'application. |
 
 Un livret corrigé change de nom, et l'application propose sa nouvelle version. Le format est décrit dans le dépôt [turath](https://github.com/bayeousmane1/turath).
 
